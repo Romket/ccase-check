@@ -56,10 +56,12 @@ add_executable(${PROJECT_NAME}
     src/scanner.cpp
 )
 
+add_subdirectory(lib/ignorelib)
 add_subdirectory(lib/ryml)
 
 target_link_libraries(${PROJECT_NAME}
     PRIVATE
+        ignorelib::ignorelib
         ryml::ryml
 )
 

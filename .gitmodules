@@ -2,3 +2,6 @@ s
 [submodule "lib/ryml"]
 	path = lib/ryml
 	url = https://github.com/biojppm/rapidyaml.git
+[submodule "lib/ignorelib"]
+	path = lib/ignorelib
+	url = https://github.com/Romket/ignorelib.git
