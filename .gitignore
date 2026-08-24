@@ -58,3 +58,4 @@ CMakeUserPresets.json
 
 # Clangd
 .clangd
+.cache
