@@ -90,6 +90,7 @@ int Parser::DisplayErrors(const Error& err)
         case Error::ErrType::ignorePathDNE:
             std::cout << "Error: ignore file specified does not exist: "
                       << err.Info << '\n';
+            break;
         case Error::ErrType::configPathNotFile:
             std::cout << "Error: config path specified is not a file: "
                       << err.Info << '\n';
